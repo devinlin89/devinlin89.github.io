@@ -1,0 +1,175 @@
+
+:root {
+  color-scheme: light;
+
+  --link-color: #1e90ff;
+  --link-visited: #551a8b;
+  --link-hover: #0066cc;
+
+  --text-color: #000;
+  --background-color: #fff;
+  --muted-color: #444;
+  --border-color: #999;
+
+  --font-family: Georgia, "Times New Roman", serif;
+  --font-size: 16px;
+  --line-height: 1.5;
+
+  --content-width: 900px;
+}
+
+/* Global styles */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--background-color);
+}
+
+body {
+  max-width: var(--content-width);
+  margin: 32px auto;
+  padding: 0 24px;
+
+  color: var(--text-color);
+  background: var(--background-color);
+
+  font-family: var(--font-family);
+  font-size: var(--font-size);
+  line-height: var(--line-height);
+}
+
+/* Links */
+
+a {
+  color: var(--link-color);
+  text-decoration: underline;
+}
+
+a:visited {
+  color: var(--link-visited);
+}
+
+a:hover,
+a:focus {
+  color: var(--link-hover);
+}
+
+/* Header and navigation */
+
+.site-header {
+  margin-bottom: 1rem;
+}
+
+.site-name {
+  margin: 0 0 0.5rem;
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.site-name a {
+  color: var(--text-color);
+  text-decoration: none;
+}
+
+nav {
+  line-height: 1.9;
+}
+
+nav a[aria-current="page"] {
+  font-weight: bold;
+}
+
+/* Main content */
+
+main {
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Headings */
+
+h1 {
+  font-size: 1.8rem;
+  margin: 1.2rem 0 1rem;
+}
+
+h2 {
+  font-size: 1.35rem;
+  margin: 1.7rem 0 0.5rem;
+}
+
+h3 {
+  font-size: 1.1rem;
+  margin: 1.2rem 0 0.4rem;
+}
+
+/* Text and lists */
+
+p {
+  margin: 0.75rem 0;
+}
+
+li {
+  margin: 0.25rem 0;
+}
+
+section {
+  margin: 1.5rem 0;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--border-color);
+  margin: 1rem 0;
+}
+
+/* Images */
+
+.profile-photo {
+  float: right;
+  width: 190px;
+  margin: 0 0 1rem 1.5rem;
+}
+
+.profile-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+figure {
+  padding: 0;
+}
+
+/* Footer */
+
+footer {
+  font-size: 0.9rem;
+  color: var(--muted-color);
+}
+
+footer p {
+  margin: 0.5rem 0;
+}
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+  body {
+    margin: 20px auto;
+    padding: 0 20px;
+  }
+
+  .profile-photo {
+    float: none;
+    width: min(100%, 240px);
+    margin: 1.5rem auto;
+  }
+
+  h1 {
+    font-size: 1.55rem;
+  }
+}
