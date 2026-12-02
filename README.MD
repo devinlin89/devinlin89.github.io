@@ -21,6 +21,8 @@ It includes the following pages:
 - **CV**: Curriculum vitae.
 - **Contact**: Contact information and external profiles.
 
+> **Note:** This is a temporary version of my personal website. Its design and content are subject to change as I continue developing and expanding it.
+
 ## Technologies
 
 - HTML5
