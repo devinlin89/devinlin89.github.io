@@ -126,6 +126,40 @@ hr {
   margin: 1rem 0;
 }
 
+/* Education */
+
+.education-entry {
+  margin: 1.5rem 0;
+}
+
+.education-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+}
+
+.education-header h3 {
+  margin: 0;
+}
+
+.education-degree {
+  margin: 0.2rem 0;
+}
+
+.education-degree span {
+  color: #667;
+  font-size: 0.9rem;
+}
+
+.education-meta {
+  color: #667;
+  font-size: 0.9rem;
+  margin: 0.2rem 0;
+  flex-shrink: 0;
+  text-align: right;
+}
+
 /* Images */
 
 .profile-photo {
