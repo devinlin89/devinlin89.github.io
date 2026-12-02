@@ -1,13 +1,15 @@
 
-# Devin Lin — Personal Website
+# Devin Lin Personal Website
 
 Source code for my personal website, hosted with GitHub Pages.
 
 **Website:** [devinlin89.github.io](https://devinlin89.github.io)
 
+![Website screenshot](/images/website_screenshot.png)
+
 ## Overview
 
-This website serves as a central place to present my background, academic interests, programming projects, photography, and contact information.
+This website serves as a place to present my background, academic interests, programming projects, photography, and contact information.
 
 It includes the following pages:
 
